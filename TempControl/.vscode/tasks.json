@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build (make)",
+      "type": "shell",
+      "command": "mingw32-make",
+      "args": ["all"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "build (clang, без make)",
+      "type": "shell",
+      "command": "clang",
+      "args": [
+        "-std=c99", "-Wall", "-Wextra", "-g",
+        "Compiler.c", "text_join.c",
+        "-o", "program.exe"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "build & run",
+      "dependsOn": "build (make)",
+      "type": "shell",
+      "command": ".\\program.exe",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "clean",
+      "type": "shell",
+      "command": "mingw32-make",
+      "args": ["clean-win"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

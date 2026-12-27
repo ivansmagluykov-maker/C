@@ -1,0 +1,46 @@
+{
+    "code-runner.executorMap": {
+        "c": "make run",
+        "cpp": "make run"
+    },
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.clearPreviousOutput": true,
+    "files.associations": {
+        "bitset": "c",
+        "algorithm": "c",
+        "flat_map": "c",
+        "flat_set": "c",
+        "format": "c",
+        "chrono": "c",
+        "mdspan": "c",
+        "string.h": "c"
+    }
+}
+
+/* {
+    "code-runner.executorMap": {
+         "c": "cd $dirWithoutTrailingSlash&& mingw32-make",
+        "cpp": "cd $dirWithoutTrailingSlash&& mingw32-make"
+    },
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.clearPreviousOutput": true,
+    "files.associations": {
+        "bitset": "c",
+        "algorithm": "c",
+        "flat_map": "c",
+        "flat_set": "c",
+        "format": "c",
+        "chrono": "c",
+        "mdspan": "c",
+        "string.h": "c"
+    }
+} */
+
+//"c": "cd \"$dir\"; if ($?) { mingw32-make -B }; if ($?) { .\\Compiler.exe }",
+//"cpp": "cd \"$dir\"; if ($?) { mingw32-make -B }; if ($?) { .\\Compiler.exe }"
+//"c": "cd $dir && clang $fileName -o $fileNameWithoutExt.exe -Wall -Wextra && $dir$fileNameWithoutExt.exe",
+//"cpp": "cd $dir && clang++ $fileName -o $fileNameWithoutExt.exe -Wall -Wextra && $dir$fileNameWithoutExt.exe"

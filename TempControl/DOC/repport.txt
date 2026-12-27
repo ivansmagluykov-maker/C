@@ -1,0 +1,12 @@
+Invalid string [10] 2026;13;01;00;00;10
+Invalid string [11] 2026;00;05;10;00;10
+Invalid string [12] 2026;03;00;10;00;10
+Invalid string [13] 2026;03;32;10;00;10
+Invalid string [14] 2026;04;10;24;00;10
+Invalid string [15] 2026;04;10;12;60;10
+Invalid string [16] 0000;05;10;12;00;10
+Invalid string [17] 2026;06;10;12;00;15abc
+Invalid string [18] 2026;08;10;12;00
+Invalid string [19] 2026;09;10;12;00;-99;1
+Invalid string [20] 
+Invalid string [21] 

@@ -1,0 +1,16 @@
+{
+    "code-runner.executorMap": {
+        "c": "cd $dir && clang $fileName -o $fileNameWithoutExt.exe -Wall -Wextra && $dir$fileNameWithoutExt.exe",
+        "cpp": "cd $dir && clang++ $fileName -o $fileNameWithoutExt.exe -Wall -Wextra && $dir$fileNameWithoutExt.exe"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.clearPreviousOutput": true,
+    "files.associations": {
+        "bitset": "c",
+        "algorithm": "c",
+        "flat_map": "c",
+        "flat_set": "c",
+        "format": "c"
+    }
+}
